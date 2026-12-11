@@ -1,0 +1,31 @@
+# Secrets — never commit
+.env
+secrets/
+service-account*.json
+google-credentials*.json
+*-sa.json
+credentials/*
+!credentials/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local mock output
+data/
+mock_bookings.jsonl
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
